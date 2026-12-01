@@ -1,0 +1,44 @@
+[
+  {
+    "id": "c1",
+    "anio": 1769,
+    "titulo": "Patente de Watt",
+    "descripcion": "James Watt, inventor escocés, patenta una máquina de vapor más eficaz que aprovecha mejor la fuerza del vapor y produce un movimiento giratorio.",
+    "bloque": "primera-ri"
+  },
+  {
+    "id": "c2",
+    "anio": 1770,
+    "titulo": "Inicio de la Primera Revolución Industrial",
+    "descripcion": "Comienza la Primera Revolución Industrial en Gran Bretaña, impulsada por el vapor, el carbón, el textil y el ferrocarril.",
+    "bloque": "primera-ri"
+  },
+  {
+    "id": "c3",
+    "anio": 1830,
+    "titulo": "Primera línea ferroviaria de pasajeros",
+    "descripcion": "George Stephenson crea la primera línea ferroviaria de pasajeros entre Manchester y Liverpool, más ligera, segura y rápida.",
+    "bloque": "primera-ri"
+  },
+  {
+    "id": "c4",
+    "anio": 1834,
+    "titulo": "Primeros sindicatos (Trade Unions)",
+    "descripcion": "Nacen los primeros sindicatos en Gran Bretaña, organizados por oficios, que reivindican mejoras salariales, reducción de jornada y derecho de asociación.",
+    "bloque": "obrero"
+  },
+  {
+    "id": "c5",
+    "anio": "1838-1848",
+    "titulo": "Cartismo",
+    "descripcion": "El movimiento cartista exige la Carta del Pueblo: sufragio universal masculino y representantes obreros en el Parlamento.",
+    "bloque": "obrero"
+  },
+  {
+    "id": "c6",
+    "anio": 1870,
+    "titulo": "Inicio de la Segunda Revolución Industrial",
+    "descripcion": "Comienza la Segunda Revolución Industrial, impulsada por la electricidad, el petróleo y los nuevos sistemas de producción (taylorismo, fordismo).",
+    "bloque": "segunda-ri"
+  }
+]

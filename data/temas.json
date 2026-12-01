@@ -1,0 +1,198 @@
+[
+  {
+    "id": "t1",
+    "titulo": "La máquina de vapor",
+    "bloque": "primera-ri",
+    "subapartados": [
+      {
+        "id": "t1-s1",
+        "titulo": "Energías antes de la Revolución Industrial",
+        "contenido": "Hasta la Primera Revolución Industrial, la energía hidráulica, la eólica y la animal eran las únicas formas de generar fuerza motriz. Desde finales del siglo XVII ya se utilizaban máquinas de vapor para extraer el agua de las minas, pero su uso era poco eficiente.",
+        "palabrasClave": ["hidráulica", "eólica", "vapor"],
+        "recuerda": "Antes de la RI la energía era hidráulica, eólica y animal. Las primeras máquinas de vapor eran poco eficientes."
+      },
+      {
+        "id": "t1-s2",
+        "titulo": "James Watt y la patente de 1769",
+        "contenido": "En 1769 James Watt, un inventor escocés, patentó una máquina de vapor más eficaz, que aprovechaba mejor la fuerza del vapor y producía un movimiento giratorio. Gracias a su asociación con el empresario Matthew Boulton, pudo comercializar con éxito su invento. La nueva máquina de vapor fue uno de los motores de la industrialización y se aplicó a la maquinaria agrícola, la industria textil y el ferrocarril.",
+        "palabrasClave": ["James Watt", "Matthew Boulton", "patente", "movimiento giratorio"],
+        "recuerda": "James Watt patentó en 1769 una máquina de vapor más eficaz. Se asoció con Boulton para comercializarla."
+      }
+    ]
+  },
+  {
+    "id": "t2",
+    "titulo": "Industria textil, siderurgia y carbón",
+    "bloque": "primera-ri",
+    "subapartados": [
+      {
+        "id": "t2-s1",
+        "titulo": "La industria textil, pionera de la mecanización",
+        "contenido": "El sector textil inglés fue el primero en mecanizar sus procesos de hilado y de tejido. Durante el siglo XVIII, el gobierno británico prohibió su importación para estimular la producción de tejidos de algodón en el interior del país (indianas). Los campos de algodón de la India y las plantaciones esclavistas de Estados Unidos permitieron abastecer a la industria textil británica a bajos precios. Además, las fibras del algodón eran muy resistentes, lo que permitió su tratamiento industrial y facilitó una serie de innovaciones técnicas en el proceso de producción textil, que incrementaron su productividad y permitieron reducir el precio de coste. El algodón, un tejido más suave e higiénico que la lana, tuvo una gran acogida y su demanda aumentó.",
+        "palabrasClave": ["textil", "mecanización", "indianas", "algodón", "productividad"],
+        "recuerda": "El textil fue el primer sector en mecanizarse. Se prohibieron las indianas para proteger la industria nacional."
+      },
+      {
+        "id": "t2-s2",
+        "titulo": "La industria siderúrgica y el carbón",
+        "contenido": "La siderurgia tradicional usaba carbón vegetal para la producción de hierro, pero el proceso era costoso y el producto resultante tenía escasa calidad. La fabricación de útiles agrícolas, máquinas, ferrocarriles y barcos aumentó considerablemente la demanda de hierro. Ello estimuló una serie de innovaciones que permitieron la creación de la siderurgia moderna.",
+        "palabrasClave": ["siderurgia", "carbón vegetal", "hierro", "siderurgia moderna"],
+        "recuerda": "La siderurgia tradicional usaba carbón vegetal y producía hierro de baja calidad. La demanda de hierro impulsó la siderurgia moderna."
+      }
+    ]
+  },
+  {
+    "id": "t3",
+    "titulo": "Transportes y expansión comercial",
+    "bloque": "primera-ri",
+    "subapartados": [
+      {
+        "id": "t3-s1",
+        "titulo": "El ferrocarril y la navegación de vapor",
+        "contenido": "A principios del siglo XIX, el transporte de mercancías y personas seguía siendo lento y costoso. El ingeniero George Stephenson logró optimizar los anteriores diseños de locomotoras movidas por vapor utilizadas en el transporte minero. Esta nueva locomotora, más ligera y segura, contribuyó a la creación, en 1830, de la primera línea ferroviaria de pasajeros, entre Manchester y Liverpool. El ferrocarril pronto permitió aumentar la seguridad en los viajes y disminuir el precio y el tiempo de los trayectos, convirtiéndose en un elemento dinamizador de la industrialización en numerosos países. De forma paralela, los estadounidenses John Fitch y Robert Fulton patentaron diferentes modelos de barco de vapor y establecieron las primeras líneas regulares de transporte a través de ríos y canales. Sin embargo, los grandes veleros continuaron dominando las rutas transoceánicas hasta la invención de la hélice.",
+        "palabrasClave": ["ferrocarril", "Stephenson", "Manchester", "Liverpool", "Fitch", "Fulton", "vapor", "hélice"],
+        "recuerda": "En 1830 Stephenson creó la primera línea de pasajeros Manchester-Liverpool. Fitch y Fulton patentaron barcos de vapor."
+      },
+      {
+        "id": "t3-s2",
+        "titulo": "Una gran expansión comercial",
+        "contenido": "Las innovaciones en los sectores agrario e industrial, así como en los transportes, permitieron consolidar una economía de mercado en la que la producción ya no se orientaba únicamente al autoconsumo. La mejora de los sistemas de transportes articuló el comercio interior entre los mercados locales, regionales y nacionales, estimulados gracias al crecimiento demográfico y la demanda interna. Por otra parte, el comercio exterior fue el gran beneficiado, particularmente entre los países occidentales y sus colonias, al intensificar el intercambio entre materias primas y productos manufacturados.",
+        "palabrasClave": ["economía de mercado", "comercio interior", "comercio exterior", "autoconsumo"],
+        "recuerda": "Se pasó del autoconsumo a la economía de mercado. El comercio interior y exterior crecieron gracias a los transportes."
+      }
+    ]
+  },
+  {
+    "id": "t4",
+    "titulo": "Sistema fabril y capitalismo",
+    "bloque": "economia",
+    "subapartados": [
+      {
+        "id": "t4-s1",
+        "titulo": "El sistema fabril de producción",
+        "contenido": "La industrialización se caracterizó por la aparición de la fábrica como lugar de producción. La evolución de los distintos sistemas de producción pasó por diversas fases: tradicionalmente la producción se había realizado de forma artesanal bajo el control de los gremios. En el siglo XVII, algunos comerciantes entregaban la materia prima a los campesinos, quienes, en sus hogares, la transformaban en productos manufacturados a cambio de un salario (domestic system). Durante la Primera Revolución Industrial se produjo la concentración de la mano de obra en un mismo edificio (fábrica), caracterizado por la mecanización, el uso de la energía del vapor y el mayor control sobre la mano de obra. La nueva manera de producir se conoce como sistema fabril, en el que cada obrero solo realiza una parte del proceso de producción (división del trabajo). Esta producción en serie comportó un aumento de la productividad y una reducción de los costes de producción.",
+        "palabrasClave": ["sistema fabril", "fábrica", "domestic system", "gremios", "división del trabajo", "producción en serie"],
+        "recuerda": "Producción: artesanal (gremios) → domestic system → fábrica. El sistema fabril se basa en la división del trabajo."
+      },
+      {
+        "id": "t4-s2",
+        "titulo": "El liberalismo económico",
+        "contenido": "La Revolución Industrial consolidó el capitalismo como sistema económico iniciado durante los siglos anteriores con el comercio colonial. Adam Smith y otros autores teorizaron sobre los principios del liberalismo económico, en los que se asienta el capitalismo: Libre iniciativa: el beneficio personal es el motor de la economía y del crecimiento. Los beneficios se reinvierten (son capital, no riqueza, de ahí el nombre de capitalismo) y el sistema favorece así el interés general. Ley de la oferta y la demanda: un mercado libre equilibra los intereses de compradores y vendedores y el precio varía según la oferta y la demanda. Requiere que el Estado no intervenga en asuntos económicos y garantice la libertad de comercio y de industria. Ley de la competencia: la competencia en el mercado estimula la innovación en ciencia y tecnología y mejora y abarata la producción.",
+        "palabrasClave": ["liberalismo económico", "Adam Smith", "libre iniciativa", "oferta y demanda", "competencia", "capital"],
+        "recuerda": "Adam Smith teorizó el liberalismo económico: libre iniciativa, ley de oferta/demanda, ley de la competencia. El Estado no interviene."
+      },
+      {
+        "id": "t4-s3",
+        "titulo": "La consolidación de la economía capitalista",
+        "contenido": "La industrialización se desarrolló bajo los principios del liberalismo económico y consolidó el capitalismo, un sistema económico en el que el capital, los medios de producción (instalaciones, maquinaria...) y los stocks son propiedad privada de una minoría de la población, la burguesía. La mayoría de la población, los trabajadores o asalariados, trabajaban en las industrias y negocios a cambio de un salario, sin compartir la propiedad o los beneficios. Si al inicio de la Revolución Industrial las empresas solían ser familiares, a medida que avanzó la industrialización muchas alcanzaron grandes dimensiones (siderúrgica, naval...) o requerían de mucho capital para financiar los nuevos sistemas de producción en cadena, como la del automóvil. Para reunir las inversiones de la gran industria se emplearon dos vías: los bancos y las sociedades anónimas (S.A.), en las que el capital es aportado por diferentes personas (accionistas).",
+        "palabrasClave": ["capitalismo", "medios de producción", "stocks", "burguesía", "asalariados", "bancos", "sociedades anónimas", "accionistas"],
+        "recuerda": "El capitalismo: capital y medios de producción son propiedad privada. Financiación: bancos y sociedades anónimas."
+      }
+    ]
+  },
+  {
+    "id": "t5",
+    "titulo": "La sociedad industrial",
+    "bloque": "sociedad",
+    "subapartados": [
+      {
+        "id": "t5-s1",
+        "titulo": "Una nueva sociedad de clases",
+        "contenido": "Las revoluciones burguesas o liberales pusieron fin a la sociedad estamental y establecieron la igualdad ante la ley de todos los ciudadanos. Al desaparecer la desigualdad jurídica, las diferencias sociales se establecieron, sobre todo, en el ámbito económico. En este nuevo marco jurídico, es la propiedad económica la que distingue las dos principales clases sociales: la burguesía, propietaria del capital productivo (fábricas, tierras, negocios, etc.) y los asalariados, que solo disponen de su capacidad de trabajo.",
+        "palabrasClave": ["sociedad de clases", "burguesía", "asalariados", "igualdad jurídica"],
+        "recuerda": "Igualdad jurídica pero desigualdad económica. Dos clases: burguesía (propietaria) y asalariados (solo su trabajo)."
+      },
+      {
+        "id": "t5-s2",
+        "titulo": "La alta burguesía: la clase dirigente",
+        "contenido": "El desarrollo del capitalismo industrial fue dando el poder económico a la alta burguesía, compuesta por grandes industriales, comerciantes y banqueros, dueños de capitales que crecían con rapidez. Con ellos también se vinculó, a menudo mediante matrimonios, la vieja nobleza europea que, pese a haber perdido sus privilegios de nacimiento, conservó sus propiedades (palacios, fincas urbanas, tierras...) y, hasta bien entrado el siglo XX, su poder e influencia política y social. Próxima o integrada en esa clase dominante, se situó una clase media-alta de acreditados profesionales liberales, técnicos y artistas (abogados, médicos, ingenieros...), altos funcionarios, militares, etc. Les caracterizaba su cualificación para las labores de dirección. La alta burguesía se convirtió así en el centro de la vida social. Sus palacetes y lujosas viviendas, sede de prestigiosos salones, su manera de vestir, sus actividades de ocio (ópera, casinos, hípica...) y sus valores morales (trabajo y ahorro, esfuerzo individual, puritanismo familiar, etc.) se impusieron como el modelo social a imitar.",
+        "palabrasClave": ["alta burguesía", "nobleza", "clase media-alta", "palacetes", "ópera", "hípica", "puritanismo"],
+        "recuerda": "La alta burguesía (industriales, comerciantes, banqueros) se alió con la vieja nobleza. Sus valores: trabajo, ahorro, puritanismo."
+      },
+      {
+        "id": "t5-s3",
+        "titulo": "La clase media",
+        "contenido": "Desde finales del siglo XIX, la llamada clase media tuvo un papel creciente. Compartía los valores de la burguesía, y aspiraba a ascender por el esfuerzo y el estudio.",
+        "palabrasClave": ["clase media", "esfuerzo", "estudio", "ascenso social"],
+        "recuerda": "La clase media (profesionales, técnicos, funcionarios, militares) aspiraba a ascender por el esfuerzo y el estudio."
+      }
+    ]
+  },
+  {
+    "id": "t6",
+    "titulo": "El movimiento obrero",
+    "bloque": "obrero",
+    "subapartados": [
+      {
+        "id": "t6-s1",
+        "titulo": "Las condiciones de vida y trabajo",
+        "contenido": "Desde las primeras décadas de la industrialización, las duras condiciones de vida y trabajo de los obreros y la conciencia de la desigualdad que les separaba de sus patrones, les impulsaron a buscar soluciones a sus problemas. Sus actuaciones (reivindicaciones, asociaciones, huelgas, revoluciones, sindicatos, partidos...), formas de organización e ideas forman el movimiento obrero.",
+        "palabrasClave": ["movimiento obrero", "condiciones de trabajo", "huelgas", "reivindicaciones"],
+        "recuerda": "Las malas condiciones laborales impulsaron el movimiento obrero: huelgas, sindicatos, partidos obreros."
+      },
+      {
+        "id": "t6-s2",
+        "titulo": "El nacimiento de los sindicatos",
+        "contenido": "Una de las primeras acciones de los trabajadores fue el ludismo, que protagonizó motines y la destrucción violenta de máquinas, por considerarlas culpables del desempleo. Junto a estas reacciones, pronto surgieron, especialmente en Gran Bretaña, sociedades de ayuda mutua entre trabajadores de un mismo oficio (hilado, tejido...), para apoyarse en caso de paro o enfermedad, crear cooperativas de consumo y exigir mejores condiciones de trabajo. En 1834, nacieron los primeros sindicatos (Trade Unions), que se organizaron por oficios y que reivindicaban el derecho de asociación, mejoras salariales, reducción de la jornada de trabajo y regulación del trabajo infantil. Entre 1838 y 1848, el movimiento obrero británico apoyó al cartismo (Carta del Pueblo), un movimiento que exigía el sufragio universal masculino para poder tener representantes obreros en el Parlamento y poder cambiar las leyes.",
+        "palabrasClave": ["ludismo", "sindicatos", "Trade Unions", "cartismo", "Carta del Pueblo", "sufragio universal masculino"],
+        "recuerda": "Ludismo (destrucción de máquinas) → Trade Unions en 1834 → Cartismo 1838-1848 (sufragio universal masculino)."
+      }
+    ]
+  },
+  {
+    "id": "t7",
+    "titulo": "Marxismo y anarquismo",
+    "bloque": "ideologias",
+    "subapartados": [
+      {
+        "id": "t7-s1",
+        "titulo": "El capitalismo como enemigo común",
+        "contenido": "Tanto el marxismo como el anarquismo se oponían al capitalismo, caracterizado por el dominio de la burguesía, la propiedad privada de los medios de producción y la miseria obrera.",
+        "palabrasClave": ["marxismo", "anarquismo", "capitalismo", "burguesía", "propiedad privada", "miseria obrera"],
+        "recuerda": "Marxismo y anarquismo coinciden en oponerse al capitalismo: dominio burgués, propiedad privada, miseria obrera."
+      },
+      {
+        "id": "t7-s2",
+        "titulo": "El marxismo",
+        "contenido": "El marxismo defendía la propiedad colectiva, era partidario de la acción política y de la formación de partidos obreros. Su objetivo era la revolución obrera, que llevaría a la dictadura del proletariado (Estado obrero, socialización de la propiedad) y finalmente al comunismo (sociedad sin clases, desaparición del Estado).",
+        "palabrasClave": ["propiedad colectiva", "acción política", "partidos obreros", "revolución obrera", "dictadura del proletariado", "comunismo"],
+        "recuerda": "Marxismo: partidos obreros → revolución obrera → dictadura del proletariado → comunismo (sociedad sin clases, desaparición del Estado)."
+      },
+      {
+        "id": "t7-s3",
+        "titulo": "El anarquismo",
+        "contenido": "El anarquismo defendía la libertad individual, la propiedad colectiva y el rechazo de la autoridad y los partidos políticos. Su objetivo era la revolución social (de forma espontánea o mediante organización sindical) para llegar a una sociedad sin clases y la extinción del Estado.",
+        "palabrasClave": ["libertad individual", "rechazo autoridad", "revolución social", "organización sindical", "extinción del Estado"],
+        "recuerda": "Anarquismo: rechazo de autoridad y partidos → revolución social (espontánea o sindical) → sociedad sin clases + extinción del Estado."
+      }
+    ]
+  },
+  {
+    "id": "t8",
+    "titulo": "La Segunda Revolución Industrial",
+    "bloque": "segunda-ri",
+    "subapartados": [
+      {
+        "id": "t8-s1",
+        "titulo": "Una nueva fase industrial",
+        "contenido": "En las últimas décadas del siglo XIX y primeras del XX, varios inventos científicos y tecnológicos impulsaron una nueva fase de industrialización que se ha denominado Segunda Revolución Industrial.",
+        "palabrasClave": ["Segunda Revolución Industrial", "siglo XIX", "siglo XX"],
+        "recuerda": "La Segunda Revolución Industrial se inició a partir de 1870 con nuevas fuentes de energía e inventos."
+      },
+      {
+        "id": "t8-s2",
+        "titulo": "Nuevas fuentes de energía: electricidad y petróleo",
+        "contenido": "Aunque la electricidad y el petróleo eran conocidos, nuevos inventos aumentaron su uso como fuente de energía en la industria y los transportes. La electricidad fue impulsada por la dinamo y el transformador, que facilitaron su producción y transporte masivos. Así se abarató y llegó a todos los puntos, promoviendo la industrialización de áreas interiores sin materias primas. Otros inventos: el teléfono, la bombilla, el motor eléctrico, el cinematógrafo, etc., activaron su uso en telecomunicaciones, iluminación, ocio, transporte... El petróleo comenzó a extraerse en Estados Unidos a mediados del siglo XIX. Al principio se usó para la iluminación, pero los inventos del motor de explosión y de diésel multiplicaron su uso como combustible de maquinaria.",
+        "palabrasClave": ["electricidad", "dinamo", "transformador", "motor eléctrico", "teléfono", "bombilla", "cinematógrafo", "petróleo", "motor de explosión", "diésel"],
+        "recuerda": "2ª RI: electricidad (dinamo, transformador, bombilla, teléfono) y petróleo (motor de explosión, diésel)."
+      },
+      {
+        "id": "t8-s3",
+        "titulo": "Nuevos sistemas de producción",
+        "contenido": "A finales del siglo XIX, la organización de la producción se basó en la fabricación en serie, que acortó el tiempo, aumentó la productividad y redujo costes. Este nuevo método de trabajo se conoce como taylorismo y divide el proceso de producción en pequeñas tareas, con tiempos y movimientos cronometrados. Así, cada obrero realiza solo una parte del proceso, se eliminan movimientos inútiles y se incentiva la mayor productividad individual. La fábrica de automóviles Ford fue una de las primeras en implantarlo con la cadena de montaje (fordismo): los coches avanzaban en una cinta transportadora pasando de unos a otros obreros y tareas. El resultado fue una producción estandarizada y masiva, con costes y precios más reducidos. Esto permitió a Ford ganar clientes de empresas competidoras y de la población con menos ingresos.",
+        "palabrasClave": ["fabricación en serie", "taylorismo", "fordismo", "cadena de montaje", "cinta transportadora", "producción estandarizada"],
+        "recuerda": "Taylorismo: tareas pequeñas y cronometradas. Fordismo (Ford): cadena de montaje, producción masiva y precios más bajos."
+      }
+    ]
+  }
+]

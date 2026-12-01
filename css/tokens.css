@@ -1,0 +1,94 @@
+/* Tokens de diseño: colores, tipografía, espaciado, sombras y radios */
+
+:root {
+  /* Colores por bloque (modo claro, contraste AA) */
+  --c-primera-ri: #4A7FA5;
+  --c-segunda-ri: #B06E12; /* ámbar oscurecido para AA sobre claro */
+  --c-economia: #2E7A4F;
+  --c-sociedad: #6B4E97;
+  --c-obrero: #B03024;
+  --c-ideologias: #A0427C;
+
+  /* Neutros */
+  --c-bg: #FAF9F7;
+  --c-surface: #FFFFFF;
+  --c-surface-alt: #F0EEE9;
+  --c-text: #24292F;
+  --c-text-soft: #5A6068;
+  --c-border: #D8D5CE;
+  --c-focus: #1A56A0;
+  --c-correct: #1E7D46;
+  --c-error: #B3261E;
+  --c-mark: #FFE58A;
+
+  /* Tintes de fondo por bloque (claro) */
+  --tint-primera-ri: #E7F0F7;
+  --tint-segunda-ri: #F9EEDA;
+  --tint-economia: #E4F2E9;
+  --tint-sociedad: #EFEAF6;
+  --tint-obrero: #F9E6E4;
+  --tint-ideologias: #F7E4EE;
+
+  /* Tipografía */
+  --font-titulo: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-cuerpo: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Escala de fuente configurable (1 / 1.125 / 1.25) */
+  --font-scale: 1;
+  --fs-base: calc(16px * var(--font-scale));
+  --fs-sm: calc(0.875em * var(--font-scale));
+  --fs-lg: calc(1.25em * var(--font-scale));
+  --fs-xl: calc(1.75em * var(--font-scale));
+  --fs-hero: calc(2.2em * var(--font-scale));
+
+  /* Espaciado */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 1rem;
+  --sp-4: 1.5rem;
+  --sp-5: 2.5rem;
+
+  /* Sombras y radios */
+  --radius: 8px;
+  --radius-lg: 14px;
+  --shadow: 0 2px 8px rgb(0 0 0 / 0.12);
+  --shadow-lg: 0 6px 20px rgb(0 0 0 / 0.18);
+
+  /* Transiciones (0 ms con prefers-reduced-motion, ver reset.css) */
+  --transition: 200ms ease;
+
+  /* Layout */
+  --nav-h-mobile: 60px;
+  --sidebar-w: 220px;
+}
+
+/* Modo oscuro: colores recalculados para contraste AA */
+[data-theme="dark"] {
+  --c-primera-ri: #6BA3CA;
+  --c-segunda-ri: #E8A83A;
+  --c-economia: #5AAE7A;
+  --c-sociedad: #9E7FCA;
+  --c-obrero: #E05A4A;
+  --c-ideologias: #C06A9C;
+
+  --c-bg: #17191D;
+  --c-surface: #22252B;
+  --c-surface-alt: #2B2F36;
+  --c-text: #E8E6E1;
+  --c-text-soft: #B5BABF;
+  --c-border: #3E434B;
+  --c-focus: #7FB4E8;
+  --c-correct: #5BC584;
+  --c-error: #F08A80;
+  --c-mark: #7A5D00;
+
+  --tint-primera-ri: #1D2C38;
+  --tint-segunda-ri: #382C17;
+  --tint-economia: #1A2F23;
+  --tint-sociedad: #272234;
+  --tint-obrero: #35201D;
+  --tint-ideologias: #322033;
+
+  --shadow: 0 2px 8px rgb(0 0 0 / 0.45);
+  --shadow-lg: 0 6px 20px rgb(0 0 0 / 0.55);
+}

@@ -1,0 +1,60 @@
+/* Estilos de impresión: apuntes completos y legibles en papel */
+@media print {
+  /* Ocultar navegación, botones, buscadores y elementos interactivos */
+  #main-nav,
+  .btn,
+  .buscador,
+  .no-print,
+  .accordion-trigger .chev,
+  .progress-bar,
+  .dd-layout,
+  .quiz-opcion {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 12pt;
+  }
+
+  #app {
+    max-width: none;
+    padding: 0;
+    min-height: auto;
+  }
+
+  /* Expandir todos los acordeones al imprimir */
+  .accordion-panel {
+    display: block !important;
+    border-top: 1px solid #999;
+  }
+  .accordion-panel[hidden] {
+    display: block !important;
+  }
+  .accordion-item {
+    break-inside: avoid-page;
+  }
+
+  /* Salto de página entre temas */
+  .accordion-item {
+    page-break-before: always;
+  }
+  .accordion-item:first-of-type {
+    page-break-before: avoid;
+  }
+
+  /* Simplificar colores y sombras para papel */
+  .accordion-item,
+  .recuerda,
+  .flashcard-face,
+  .timeline-card {
+    box-shadow: none !important;
+    border: 1px solid #666;
+  }
+
+  .recuerda { background: #f2f2f2 !important; }
+  mark, mark.kw { background: transparent !important; font-weight: 700; }
+
+  a { color: #000; text-decoration: none; }
+}

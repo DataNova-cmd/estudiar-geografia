@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- Aplicación de estudio: La Revolución Industrial y sus consecuencias -->
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Revolución Industrial y sus consecuencias</title>
+  <meta name="description" content="Aplicación de estudio sobre la Revolución Industrial: apuntes, cronología, flashcards, test y glosario." />
+  <!-- Única petición externa permitida: Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/print.css" />
+</head>
+<body>
+  <!-- Navegación lateral (escritorio) / inferior (móvil) -->
+  <nav id="main-nav" aria-label="Navegación principal">
+    <a href="#inicio" class="nav-link" data-focus="inicio">🏠 Inicio</a>
+    <a href="#apuntes" class="nav-link">📚 Apuntes</a>
+    <a href="#cronologia" class="nav-link">🕰️ Cronología</a>
+    <a href="#flashcards" class="nav-link">🃏 Flashcards</a>
+    <a href="#test" class="nav-link">📝 Test</a>
+    <a href="#comparador" class="nav-link">⚖️ Comparador</a>
+    <a href="#glosario" class="nav-link">📖 Glosario</a>
+    <a href="#examen" class="nav-link">🎓 Examen</a>
+    <a href="#ajustes" class="nav-link">⚙️ Ajustes</a>
+  </nav>
+
+  <!-- Contenido dinámico de la SPA -->
+  <main id="app" aria-live="polite" data-focus="app"></main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
